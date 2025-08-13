@@ -1,0 +1,28 @@
+{
+  "name": "finite-logic",
+  "version": "1.0.0",
+  "description": "Perform fuzzy logic using linguistic values",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rohit-sabapathi/finite-logic.git"
+  },
+  "keywords": [
+    "fuzzy",
+    "logic",
+    "linguistic",
+    "truth",
+    "values",
+    "finite",
+    "logic"
+  ],
+  "author": "Rohit Sabapathi A",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/rohit-sabapathi/finite-logic/issues"
+  },
+  "homepage": "https://github.com/rohit-sabapathi/finite-logic#readme"
+}
